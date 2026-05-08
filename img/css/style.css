@@ -1,0 +1,484 @@
+
+*{
+    margin:0 ;
+    padding: 0;
+
+}
+
+.navbar{
+    width: 90%;
+    display: flex;
+    margin: auto;
+    padding: 30px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+ul li{
+    list-style: none;
+    display: inline-block;
+    padding:10px 16px ;
+}
+ul li a{
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: rgb(248, 243, 241);
+    margin-top: -3%;
+    transition: .5 ease;
+}
+ul li a:hover{
+    color: rgb(231, 139, 34);
+}
+.information{
+    margin-left: 5%;
+    margin-top: 6%;
+}
+.information h1{
+    font-size: 50px;
+    letter-spacing: 0px;
+    line-height: 30px;
+    color: aliceblue;
+    text-align: left;
+}
+
+.information h4{
+    font-size: 25px;
+    letter-spacing: 1px;
+    line-height: 25px;
+    color: aliceblue;
+
+}
+.information span{
+    color: rgb(238, 197, 107);
+
+}
+.information h5{
+    font-size: 25px;
+    letter-spacing: 0px;
+    line-height: 25px;
+    color: aliceblue;
+
+}
+.information a{
+    text-decoration: none;
+    color: rgb(253, 218, 60);
+   background-color: rgb(17, 16, 13);
+    margin: 10% 0;
+    padding: 20px 25px;
+    border-radius: 10;
+    display: inline-block;
+    transition: 5. ease;
+}
+.information a:hover{
+    background-color: rgb(246, 247, 240);
+}
+.image{
+    width: 150%;
+    height: 80%;
+    right: 100px;
+    bottom: 0;
+
+}
+.image img{
+
+    position: absolute;
+    width: 150px;
+    height: 140px;
+    left: 40%;
+    transform: translate(-80%);
+    bottom: 1%;
+    transition: left 5s ease;
+}
+.image:hover .girl{
+    left: 55%;
+
+}
+/* Gallery*/
+
+.Gallery{
+    display: inline-block;
+    border: 2px solid hsl(325, 69%, 61%);
+    margin: 10px;
+    width: 420PX;
+}
+.Gallery .description{
+    padding: 10px;
+    text-align: center;
+   
+}
+.Gallery:hover{
+    border: 1px solid hsl(323, 81%, 43%);
+}
+.Gallery img{
+    width: 100%;
+    height: auto;
+}
+.Gallery{
+    margin:1 ;
+    padding: 1;
+
+}
+
+.Gallery{
+    background-color: rgb(248, 18, 152);
+}
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0%;
+    background-color: rgba(255, 173, 207, 0.753);
+}
+nav{
+    background: #f7a3d7;
+    width: 100%;
+    overflow: auto;
+}
+ul{
+    margin: 1%;
+    padding: 1%;
+    list-style: none;
+}
+li{
+    float: right;
+}
+nav a{
+    width: 120px;
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    background-color: rgb(233, 40, 185);
+    font-size: 17px;
+    color: rgb(252, 48, 191);
+    padding: 20px10px;
+font-family: Arial, Helvetica, sans-serif;
+}
+/* end Gallery*/
+
+/*about*/
+.About{
+    margin: 1px;
+    padding: 1px;
+    box-sizing: border-box;
+}
+
+#About{
+    background-color: aqua;
+    height: 100vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:medium;
+}
+.container{
+    width: 30%;
+    margin: 1 auto;
+    padding: 40px 20px;
+    overflow: hidden;
+
+}
+
+.about-us-head{
+    margin: 10px auto;
+}
+.head{
+  
+        text-align:right;
+        font-size: 3rem;
+        font-weight: #be2323;
+    
+}
+.about-us-wrapper{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 55px;
+
+}
+.about-us-image{
+    margin-right: 10px;
+    flex: 1;
+    border-radius: 10px;
+
+}.about-us-content{
+    flex: 10;
+}
+
+.about-us-image img{
+    width: 50%;
+    display: block;
+    height: auto;
+    transition: 3s ease-in-out;
+
+}
+.about-us-image:hover img{
+    transform: scale(1.1);
+}
+.content-head{
+    font-size: 50px;
+    font-weight: 700;
+    position: relative;
+
+}
+.content-head::before{
+    counter-reset: none;
+    position: absolute;
+    width: 200px;
+    height: 50x;
+    background-color: #ec4daa;
+    bottom: 5px;
+    margin-right: 50px;
+
+}
+.content-para{
+    font-size: 150px;
+    margin: 100px 0;
+    font-weight: 800;
+    line-height: 1,5;
+   margin-right: 40%;
+   border-color: #ec4daa;
+   margin-right: auto;
+}
+.content-button{
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 10px;
+    font-size: 19px;
+    background-color: s#242123;
+    outline: none;
+    border: none;
+    color: rgb(156, 71, 111);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: .3 ease-in-out;
+}
+.content-button:hover{
+    background-color: black;
+}
+/*end about*/
+
+/*more*/
+
+
+.more{
+    display: inline-block;
+    border: 2px solid hsl(24, 71%, 58%);
+    margin: 10px;
+    width: 1750px;
+    text-align: center;
+}
+.more .description{
+    padding: 10px;
+    text-align: center;
+    font-size: 100px;
+   
+}
+.more:hover{
+    border: 1px solid hsl(19, 38%, 36%);
+}
+.more img{
+    width: 100%;
+    height: auto;
+}
+.more{
+    margin:1 ;
+    padding: 1;
+
+}
+
+.more{
+    background-color: rgb(170, 134, 56);
+}
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0%;
+    background-color: rgba(214, 176, 93, 0.753);
+}
+nav{
+    background: #745c38;
+    width: 1000%;
+    overflow: auto;
+    font-size: 100px;
+}
+ul{
+    margin: 1%;
+    padding: 1%;
+    list-style: none;
+    font-size: 100px;
+}
+li{
+    float: right;
+}
+nav a{
+    width: 500px;
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    background-color: rgb(187, 141, 15);
+    font-size: 3000px;
+    color: rgb(252, 48, 191);
+    padding: 20px10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+ .more a{
+    text-decoration: none;
+    color: rgb(221, 220, 216);
+    margin: 10% 0;
+    padding: 20px 25px;
+    border-radius: 10;
+    display: inline-block;
+    transition: 5. ease;
+    font-size: 100px;
+}
+ul li a:hover{
+    color: rgb(24, 13, 1);
+}
+/*end more*/
+
+/*start skills*/
+.skills{
+
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+body{
+    background: #333;
+}
+.inner{
+    padding-top: 20px;
+
+}
+.header{
+    text-align: center;
+    color: #fff;
+    padding: 1rem;
+    position: relative
+    ;
+}
+.header:after{
+    content: none;
+    position: absolute;
+    bottom: 50%;
+    transform: translate(-58%);
+    height: 4px;
+    width: 100px;
+    background-color: #2ecc71;
+    
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    grid-gap: 1rem;
+    padding: 1rem 80px;
+    font-size: 1.2rem;
+}
+.skill-box{
+    padding: 1rem;
+    color: #ddd;
+    cursor: pointer;
+}
+.skill-title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+.img{
+    width: 90px;
+    height: 90px;
+    position: relative;
+    border-radius: 45px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.skill-icon{
+    width: 50px;
+}
+
+/*end skill*/
+
+/*start contact*/
+
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+text-align: center;
+}
+
+.body{
+    background: linear-gradient(135deg, #e0f7fa, #fff0f6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+
+}
+.contact-container{
+    background-color: #efff;
+    border-radius: 16px;
+    box-shadow: 0 10px rgba(red, green, blue, alpha);
+    max-width: 600px;
+    width: 100%;
+    padding: 32px;
+
+}
+.contact-container2{
+text-align: center;
+margin-bottom: 25px;
+color:#00796b;
+font-size: 32px;
+}
+.form-group{
+    margin-bottom: 22px;
+}
+input, textarea{
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid#999;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #f0f0f0;
+
+}
+input:focus, textarea:focus{
+    border: #00acc1;
+    box-shadow: 0 0 5px rgba(0, 172, 193, 0.753);
+    outline: none;
+
+}
+textarea{
+        resize: vertical;
+        min-height: 120px;
+
+}
+button{
+    display: block;
+    margin: auto;
+    background-color: 3fff;
+    border: none;
+padding: 12px 16px;
+font-size: 16px;
+border-radius: 8px;
+cursor: pointer;
+transition: 0.3s ease;
+text-align: center;
+}
+button:hover{
+    background-color: #CC5100;
+}
